@@ -1,24 +1,20 @@
-# Accident Severity Prediction
+# Accident Severity Prediction 🚗💥
 
-This project uses Machine Learning to predict accident severity 
-based on time, location, weather conditions, and speed.
-
-## Model Used
-Logistic Regression
+This project uses Machine Learning to predict accident severity.
 
 ## Features
-- Time of accident
-- Location (City / Highway)
-- Weather conditions
-- Speed
+- Logistic Regression Model
+- Train/Test Split
+- Accuracy Score
+- Classification Report
 
-## Output
-The model predicts:
-- Minor
-- Serious
-- Critical
-
-## Technologies
+## Technologies Used
 - Python
 - Pandas
 - Scikit-learn
+
+## How to Run
+
+pip install pandas scikit-learn
+
+python3 severity_model.py
